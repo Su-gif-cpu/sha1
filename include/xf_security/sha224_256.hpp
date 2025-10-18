@@ -596,6 +596,7 @@ inline void generateMsgSchedule(hls::stream<SHA256Block>& blk_strm,
     }
 }
 
+
 inline void sha256_iter(uint32_t& a,
                         uint32_t& b,
                         uint32_t& c,
